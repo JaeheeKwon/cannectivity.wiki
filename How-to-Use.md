@@ -10,3 +10,5 @@ sudo ip link set up can0
 ```
 
 can0 can be adjusted. If you have peakcan device connected first, this might be can3.
+
+<img width="1433" height="1323" alt="image" src="https://github.com/user-attachments/assets/137238aa-1ab9-41fc-8f88-f4e3331ab046" />
