@@ -3,8 +3,10 @@ https://www.google.com/search?q=linux+how+to+use+gs_usb+can+device&oq=linux+how+
 
 
 
-`sudo modprobe gs_usb`
-`sudo ip link set can0 type can bitrate 500000  # Set bitrate to 500kbps (adjust as needed)`
-`sudo ip link set up can0`
+```
+sudo modprobe gs_usb
+sudo ip link set can0 type can bitrate 500000  # Set bitrate to 500kbps (adjust as needed)
+sudo ip link set up can0
+```
 
 can0 can be adjusted. If you have peakcan device connected first, this might be can3.
